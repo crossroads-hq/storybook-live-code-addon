@@ -1,5 +1,7 @@
 # Storybook Live Code
 
+> **No longer maintained.** 0.3.4 is the final release. Try [storybook-addon-code-editor](https://github.com/JeremyRH/storybook-addon-code-editor), the project this package was forked from.
+
 MUI-inspired live code blocks for Storybook Docs.
 
 ## Fork Status
