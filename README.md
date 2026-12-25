@@ -220,13 +220,3 @@ npm test
 npm run build-storybook
 npm pack --dry-run
 ```
-
-## Roadmap
-
-- Extract Storybook-specific docs helpers around `parameters.docs.page`.
-- Add a registry-driven API for component examples.
-- Add tests after the manual UX review is complete.
-
-## Status
-
-`0.3.2` is a shareable prototype, not a production-ready Storybook addon yet.
