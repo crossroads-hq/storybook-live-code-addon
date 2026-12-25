@@ -1,6 +1,6 @@
 {
   "name": "storybook-live-code",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "MUI-inspired live code blocks for Storybook docs, with compact snippets, expanded source, and a CodeMirror editor.",
   "type": "module",
   "main": "./dist/storybook-live-code.js",
@@ -74,7 +74,7 @@
   },
   "overrides": {
     "@joshwooding/vite-plugin-react-docgen-typescript@0.7.0": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     }
   }
 }

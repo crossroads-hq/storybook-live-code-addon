@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.4
+
+Final release. This package is no longer maintained; try `storybook-addon-code-editor` instead.
+
+- Added the upstream copyright notice (Jeremy Holcomb) to `LICENSE`. Earlier published versions credit the upstream project only in the README.
+- Updated `react-live` to version 5.
+
 ## 0.3.3
 
 - Fixed syntax coloring for pasted JSX with multiline opening tags.

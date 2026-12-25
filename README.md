@@ -1,5 +1,7 @@
 # Storybook Live Code
 
+> **No longer maintained.** 0.3.4 is the final release. Try [storybook-addon-code-editor](https://github.com/JeremyRH/storybook-addon-code-editor), the project this package was forked from.
+
 MUI-inspired live code blocks for Storybook Docs.
 
 ## Fork Status
@@ -218,13 +220,3 @@ npm test
 npm run build-storybook
 npm pack --dry-run
 ```
-
-## Roadmap
-
-- Extract Storybook-specific docs helpers around `parameters.docs.page`.
-- Add a registry-driven API for component examples.
-- Add tests after the manual UX review is complete.
-
-## Status
-
-`0.3.2` is a shareable prototype, not a production-ready Storybook addon yet.
